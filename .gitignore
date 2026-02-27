@@ -1,0 +1,7 @@
+/.claude
+files/
+*.mp3
+*.wav
+models/
+logs.txt
+claude_session.md
