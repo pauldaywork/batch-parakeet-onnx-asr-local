@@ -39,7 +39,9 @@ python onnx-max.py
 ```
 
 ## Files and folders
-- onnx.py - runs the script
+- onnx.py - runs transcriptions on mutiple gpu's
+- onnx-single.py - runs transcriptions on a single gpu
+- onnx-max.py - runs mutiple transcriptions at once on mutiple gpu's
 - files/ - folder with audio files to process
 - models/ - folder with onnx models
 
